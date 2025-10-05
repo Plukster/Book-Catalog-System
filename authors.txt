@@ -1,0 +1,10 @@
+1,George Orwell,1903
+2,J.K. Rowling,1965
+3,Stephen King,1947
+4,Margaret Atwood,1939
+5,Franz Kafka,1883
+6,Agatha Christie,1890
+7,Ernest Hemingway,1899
+8,Toni Morrison,1931
+9,Charles Dickens,1812
+10,Mary Shelley,1818
